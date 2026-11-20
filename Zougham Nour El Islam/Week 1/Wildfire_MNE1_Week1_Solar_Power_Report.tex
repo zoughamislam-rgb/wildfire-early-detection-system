@@ -1,0 +1,85 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, margin=2.2cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}\definecolor{navy}{HTML}{0F294A}
+\definecolor{rust}{HTML}{9A3412}
+\definecolor{slate}{HTML}{475569}\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}\begin{document}
+% Author: Nour El Islam Zougham
+\begin{flushright}\small\color{slate}Written by: Nour El Islam Zougham\end{flushright}
+% Header Block
+{\color{rust}\small\textbf{WILDFIRE INTERVENTION SYSTEM \textbullet{} MNE-1: SOLAR \& OFF-GRID POWER}}\par\vspace{4pt}
+{\color{navy}\LARGE\textbf{Week 1 Technical Report: Off-Grid Power Architecture \& Initial Requirements}}\par\vspace{4pt}
+{\color{slate}\small Scope: Baseline Power System Analysis, Energy Budgeting Methodology, and Component Compatibility Framework}
+\vspace{4pt}
+{\color{navy}\hrule height 1.5pt}
+\vspace{12pt}\section*{\color{navy}1. Power System Supply \& Load Profile}
+The off-grid power architecture for the Wildfire Intervention System relies on a photovoltaic (PV) panel and a rechargeable battery bank managed initially via a commercial Pulse-Width Modulation (PWM) charge controller. To establish an accurate energy budget, system consumers are categorized by their operational duty cycles:
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+\item \textbf{Continuous Baseline Loads:} Control, sensing, and communication electronics that require uninterrupted 24-hour power delivery.
+\item \textbf{Intermittent High-Power Loads:} Electrically driven water-handling equipment, such as pumps and actuation valves, that operate strictly on demand.
+\end{itemize}
+Furthermore, system operation is divided into a \textbf{daytime generation phase}---intended to recharge the battery and execute energy-intensive water preparation directly from solar power---and an \textbf{overnight battery-only phase}, which must sustain continuous electronics while preserving reserve capacity for nocturnal spray events. Exact power ratings and operating durations remain to be confirmed from component datasheets before finalizing energy calculations.\section*{\color{navy}2. Photovoltaic (PV) Sizing Methodology}
+Accurate PV sizing distinguishes between a panel's \textbf{nameplate power rating} ($\text{W}$), measured under ideal laboratory Standard Test Conditions, and the \textbf{actual daily energy collected} ($\text{Wh}$), which is constrained by varying solar irradiance, thermal derating, and system conversion losses. Daily energy demand is modeled by summing the individual energy requirements of each subsystem:
+\begin{equation*}
+E_{\text{total}} = \sum_{i} E_i = \sum_{i} \left( P_{\text{avg}, i} \times t_i \right)
+\end{equation*}
+where $P_{\text{avg}, i}$ represents the average power draw ($\text{W}$) and $t_i$ represents the daily operating duration ($\text{h}$) of load $i$. Operating duration critically determines the net daily energy impact of high-power intermittent loads relative to low-power continuous loads. Because final panel selection depends on confirmed total daily energy demand, site-specific solar irradiance (Peak Sun Hours), system efficiency losses, and battery charging overhead, no definitive PV wattage is specified until those parameters are established.\section*{\color{navy}3. Rechargeable Battery Sizing, Safety \& Day/Night Energy Management}
+The energy storage subsystem is characterized by its \textbf{nominal voltage} ($V_{\text{nom}}$, in $\text{V}$), \textbf{charge capacity} ($C$, in $\text{Ah}$), and \textbf{stored nominal energy} ($E_{\text{nom}}$, in $\text{Wh}$):
+\begin{equation*}
+E_{\text{nom}} = V_{\text{nom}} \times C \qquad \text{and} \qquad E_{\text{usable}} = E_{\text{nom}} \times \mathrm{DoD}_{\max} \times \eta_{\mathrm{discharge}}
+\end{equation*}
+In practice, \textbf{usable energy} ($E_{\text{usable}}$) is strictly lower than nominal energy due to \textbf{allowable discharge (Depth of Discharge, DoD)} thresholds required to preserve cycle life, as well as internal resistance losses, high-current voltage sag, and ambient temperature effects. Safe integration requires strict voltage compatibility across the bus, adherence to continuous and peak discharge current limits, and circuit protection against overcharging, deep discharge, and short circuits. To minimize required battery capacity without compromising emergency readiness, energy-intensive water preparation is scheduled during daylight hours to draw directly from PV generation, conserving overnight battery reserves for continuous baseline electronics and nocturnal spray actuation.\section*{\color{navy}4. Pulse-Width Modulation (PWM) Solar Charge Control}
+A commercial PWM solar charge controller regulates energy transfer between the PV panel and the battery by rapidly switching the direct electrical connection on and off, tapering average current as the battery nears full charge to prevent overcharging. Selecting a compatible unit requires verifying:
+\begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+\item \textbf{Battery Compatibility:} Supported nominal battery voltage and chemistry-specific charging profiles (Bulk, Absorption, and Float stages).
+\item \textbf{PV Input Limits:} Maximum PV open-circuit voltage ($V_{\text{OC}}$) tolerance, including cold-weather voltage rise margins.
+\item \textbf{Current Rating:} Continuous charging-current limit relative to the panel's short-circuit current ($I_{\text{SC}}$).
+\item \textbf{Safety Protections:} Reverse-polarity protection, overcurrent/short-circuit protection, low-voltage load disconnect (LVD), and nighttime reverse-current blocking.
+\end{itemize}
+While reliable and cost-effective for Prototype~1, PWM controllers have an inherent efficiency limitation: because they clamp the solar panel directly to the battery voltage, they cannot track or maintain the panel's maximum-power operating point, resulting in unharvested power whenever panel optimal voltage exceeds battery terminal voltage.\section*{\color{navy}5. DC-DC Buck (Step-Down) Voltage Regulation}
+A buck converter steps down a higher, variable DC bus voltage (such as a $12\,\text{V}$ battery rail) to a stable, regulated lower DC voltage (such as $5\,\text{V}$ or $3.3\,\text{V}$) suitable for control and sensing electronics. Selecting a compatible converter requires verifying four primary parameters:
+\begin{enumerate}[leftmargin=1.5em, itemsep=2pt]
+\item \textbf{Input Voltage Range:} Must span the battery's full discharge-to-charge voltage window without dropout or overvoltage damage.
+\item \textbf{Regulated Output Voltage:} Tightly regulated, low-ripple DC output matching downstream electronics.
+\item \textbf{Maximum Output Current:} Rating exceeding peak combined load demand with adequate thermal headroom.
+\item \textbf{Conversion Efficiency ($\eta$):} High efficiency across light-load operating conditions to minimize parasitic battery drain.
+\end{enumerate}
+Functionally, a buck converter acts strictly as a load-side voltage regulator and must not be conflated with a solar charge controller, which executes chemistry-specific charging profiles between the PV panel and the battery.\section*{\color{navy}6. Maximum Power Point Tracking (MPPT) vs. PWM Comparison}
+Because a photovoltaic panel exhibits a non-linear current-voltage ($I\text{--}V$) characteristic, instantaneous output power ($P = V \times I$) peaks at a single operating coordinate---the \textbf{Maximum Power Point (MPP)}, defined by $(V_{\text{mp}}, I_{\text{mp}})$---which shifts dynamically with irradiance and cell temperature.\par\vspace{4pt}
+\noindent\begin{tabularx}{\textwidth}{>{\bfseries}p{2.65cm} X X}
+\toprule
+Attribute & \textbf{PWM Charge Controller} & \textbf{MPPT Charge Controller} \\
+\midrule
+Operating Voltage & Forces PV panel to match battery terminal voltage ($V_{\text{pv}} \approx V_{\text{batt}}$). & Decouples PV and battery; holds PV array at optimal $V_{\text{mp}}$. \\
+\addlinespace[4pt]
+Power Harvesting & Loses excess voltage headroom whenever $V_{\text{mp}} > V_{\text{batt}}$. & Converts excess PV voltage into additional charging current. \\
+\addlinespace[4pt]
+Dynamic Tracking & Does not search for or track shifting $I\text{--}V$ curve peaks. & Continuously tracks shifting MPP across changing temperature and irradiance. \\
+\addlinespace[4pt]
+Project Scope & Selected baseline architecture for Prototype~1. & Comparative research benchmark for future upgrades (no Week~1 build). \\
+\bottomrule
+\end{tabularx}
+\par\vspace{6pt}In accordance with project scope, Prototype~1 baselines a commercial PWM controller for simplicity and reliability, while MPPT is evaluated strictly as a comparative efficiency benchmark for potential future system upgrades.\section*{\color{navy}7. Initial System Requirements \& Component Selection Framework}
+At the Week~1 stage, the power architecture is defined at the conceptual block level---comprising a solar PV array, a commercial PWM charge controller, a rechargeable battery bank, low-voltage control electronics, and electrically driven water-handling actuators. In accordance with engineering verification standards, no unverified power or duration estimates are assumed; exact load supply voltages, continuous and peak current ratings, duty cycles, and site irradiance figures are explicitly logged as \textbf{To Be Confirmed (TBC)} pending component datasheet review.\par\vspace{4pt}
+\noindent\begin{tabularx}{\textwidth}{>{\bfseries}p{3.0cm} X >{\bfseries\color{rust}}p{1.2cm}}
+\toprule
+System Interface & \textbf{Electrical Compatibility Requirement} & \textbf{\color{black}Status} \\
+\midrule
+PV Panel $\rightarrow$ PWM & Panel cold-adjusted $V_{\text{OC}} <$ controller max PV voltage; controller current rating $> I_{\text{SC}}$ with safety margin. & TBC \\
+\addlinespace[4pt]
+PWM $\rightarrow$ Battery & Controller nominal voltage and charging algorithm profile match battery voltage and cell chemistry. & TBC \\
+\addlinespace[4pt]
+Battery $\rightarrow$ Water Loads & Battery continuous and peak discharge ratings exceed pump/valve startup surge currents without BMS cutoff. & TBC \\
+\addlinespace[4pt]
+Battery $\rightarrow$ Buck $\rightarrow$ Logic & Buck $V_{\text{in}}$ spans full battery voltage swing; regulated $V_{\text{out}}$ and $I_{\text{out, max}}$ satisfy logic and sensor rails. & TBC \\
+\bottomrule
+\end{tabularx}
+\end{document}
