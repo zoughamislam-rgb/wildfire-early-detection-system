@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plan final de 2 semaines — Prototype de détection d’incendie</title>
+<style>
+:root{--bg:#f3f6fb;--surface:#fff;--text:#14213d;--muted:#5b6780;--line:#dbe3f0;
+--p1:#7c3aed;--p2:#2563eb;--p3:#64748b;--p4:#059669;--p5:#d97706;--p6:#e11d48;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--surface:#18203a;--text:#eaf0ff;--muted:#a3b0cf;--line:#2c3860;
+--p1:#a78bfa;--p2:#60a5fa;--p3:#94a3b8;--p4:#34d399;--p5:#fbbf24;--p6:#fb7185;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1424;--surface:#18203a;--text:#eaf0ff;--muted:#a3b0cf;--line:#2c3860;
+--p1:#a78bfa;--p2:#60a5fa;--p3:#94a3b8;--p4:#34d399;--p5:#fbbf24;--p6:#fb7185;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:clamp(1.6rem,4.5vw,2.4rem);line-height:1.15;margin:8px 0 8px;letter-spacing:-.02em}
+h2{font-size:1.35rem;margin:36px 0 12px}
+.sub{color:var(--muted);max-width:68ch;margin:0 0 16px}
+.band{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:18px 0 10px}
+.band span{display:block}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.9rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.week{font-weight:700;margin:26px 0 10px;padding-left:12px;border-left:5px solid var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:color-mix(in srgb,var(--c) 9%,var(--surface));border:1px solid var(--line);border-top:6px solid var(--c);border-radius:10px;padding:14px 16px}
+.card h3{margin:0 0 2px;font-size:1.05rem}
+.day{display:inline-block;background:var(--c);color:#fff;font-weight:700;font-size:.8rem;border-radius:6px;padding:1px 8px;margin-right:6px}
+:root[data-theme="dark"] .day{color:#0e1424}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .day{color:#0e1424}}
+.date{color:var(--muted);font-size:.85rem}
+.card ul{margin:8px 0;padding-left:18px}
+.card li{margin:3px 0}
+.proof{margin-top:8px;font-size:.9rem;font-weight:600;color:var(--c)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:color-mix(in srgb,var(--p2) 14%,var(--surface))}
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.dec div{border-left:6px solid var(--p6);background:color-mix(in srgb,var(--p6) 9%,var(--surface));border-radius:8px;padding:10px 14px}
+.warn{border-left:6px solid var(--p5);background:color-mix(in srgb,var(--p5) 12%,var(--surface));border-radius:8px;padding:10px 14px}
+.warn ul{margin:6px 0 0;padding-left:18px}
+.chk{list-style:none;padding:0;margin:0;columns:2 280px}
+.chk li{break-inside:avoid;padding:4px 0}
+.chk label{cursor:pointer}
+.chk input{accent-color:var(--p4);width:18px;height:18px;vertical-align:-3px;margin-right:8px}
+#prog{font-weight:700;color:var(--p4)}
+</style>
+</head>
+<body>
+<main>
+<h1>Prototype multisensoriel de détection précoce des incendies de forêt</h1>
+<p class="sub">Plan final de 2 semaines, du lundi 23 novembre au dimanche 6 décembre 2026. Objectif : préparer sérieusement la réalisation (cahier des charges, fiches, architecture, câblage, inventaire, protocole d’essais). Ce n’est pas un système opérationnel : une alerte est à vérifier par un opérateur.</p>
+<div class="band" id="band"></div>
+<div class="legend" id="legend"></div>
+
+<div class="week">Semaine 1 — Comprendre et documenter (J1 à J7)</div>
+<div class="grid" id="w1"></div>
+<div class="week">Semaine 2 — Concevoir et préparer (J8 à J14)</div>
+<div class="grid" id="w2"></div>
+
+<h2>Câblage de départ (à vérifier sur ta carte)</h2>
+<div class="box scroll"><table>
+<tr><th>Fonction</th><th>GPIO</th><th>Précaution</th></tr>
+<tr><td>KY-026 AO</td><td>GPIO1</td><td>ADC1 ; module alimenté en 3,3 V</td></tr>
+<tr><td>KY-026 DO</td><td>GPIO4</td><td>Niveau 3,3 V</td></tr>
+<tr><td>SHT31 SDA / SCL</td><td>GPIO8 / GPIO9</td><td>Adresse 0x44 ou 0x45 ; vérifier les pull-ups</td></tr>
+<tr><td>PMS5003 TX → ESP32 RX</td><td>GPIO18</td><td>Alimentation 5 V séparée du 3V3 ; GND commun ; niveau de TX mesuré avant connexion</td></tr>
+<tr><td>LED d’alerte</td><td>GPIO47</td><td>Résistance en série</td></tr>
+<tr><td>Buzzer</td><td>GPIO21</td><td>Transistor NPN + résistance de base (+ diode si buzzer inductif)</td></tr>
+</table></div>
+
+<h2>Trois décisions à faire valider le 7 décembre</h2>
+<div class="dec">
+<div><b>1. Mise sous tension</b><br>Source d’alimentation, courant du PMS5003, niveaux logiques confirmés.</div>
+<div><b>2. Essais à risque</b><br>Autorisation, supervision et procédure de sécurité pour source chaude, fumée ou aérosol.</div>
+<div><b>3. Périmètre et budget</b><br>MLX90640 reporté ou non, achats prioritaires en DZD, Wi-Fi seul pour la v1.</div>
+</div>
+
+<h2>Règles de sécurité et limites</h2>
+<div class="warn"><ul>
+<li>Le KY-026 est un outil de démonstration à courte portée, pas une preuve de détection en forêt.</li>
+<li>Le PMS5003 ne distingue pas fumée, poussière et autres particules ; le SHT31 est un capteur de contexte.</li>
+<li>Aucun essai avec flamme, combustion, fumée ou aérosol sans autorisation et procédure du laboratoire.</li>
+<li>Les seuils et poids de fusion viennent de mesures : ce ne sont pas des valeurs officielles.</li>
+<li>Pas de montage complet avant confirmation de l’alimentation, des niveaux logiques et du brochage.</li>
+</ul></div>
+
+<h2>Liste de contrôle finale <span id="prog"></span></h2>
+<div class="box"><ul class="chk" id="chk"></ul></div>
+</main>
+<script>
+var P={1:["Cadrer","var(--p1)"],2:["Étudier","var(--p2)"],3:["Revue","var(--p3)"],4:["Concevoir","var(--p4)"],5:["Préparer les essais","var(--p5)"],6:["Livrer","var(--p6)"]};
+var D=[
+[1,1,"Lun 23/11","Définir le problème",["Problème en 8–10 lignes ; utilisateur : un opérateur vérifie l’alerte","Périmètre : 1 nœud fixe, alimentation labo, alerte locale, Wi-Fi si dispo","Limites + demande des règles du labo à l’encadrant"],"Cahier des charges (1 page)"],
+[2,1,"Mar 24/11","Comprendre les indicateurs",["Tableau phénomène / indicateur / capteur / perturbations","Indispensables : KY-026, PMS5003, SHT31 ; option : MLX90640"],"Tableau comparatif + justification"],
+[3,2,"Mer 25/11","Étudier l’ESP32-S3",["Variante exacte de l’ESP32-S3-DevKitC-1 et doc officielle","Pinout réel : ADC1, I2C, UART, broches réservées","Pré-inventaire : photos et références, aucun branchement"],"Fiche ESP32-S3 + brochage provisoire"],
+[4,2,"Jeu 26/11","Étudier le KY-026",["Brochage VCC / GND / AO / DO, alimentation 3,3 V","AO analogique et DO par comparateur","Limites : courte portée, sensible au soleil"],"Fiche KY-026"],
+[5,2,"Ven 27/11","Étudier le PMS5003",["UART 9600 bauds, trame de 32 octets, checksum","Alimentation 5 V ; niveau des données à vérifier","Il mesure des particules, pas leur origine"],"Fiche PMS5003 + précautions"],
+[6,2,"Sam 28/11","SHT31 et thermique",["SHT31 : adresse, tension, brochage du breakout","MLX90640 : 32 × 24, champ de vision","Décision écrite sur l’option thermique"],"Fiches SHT31 et MLX90640"],
+[7,3,"Dim 29/11","Revue de la semaine 1",["Corriger les contradictions, lister les inconnues","5 questions précises à l’encadrant","Sauvegarde + copie de sécurité"],"Dossier semaine 1 organisé"],
+[8,4,"Lun 30/11","Architecture fonctionnelle",["Acquisition → qualité → filtrage → fusion → décision → alarme / journal / communication","Alerte locale séparée du Wi-Fi ; LoRa en extension","Détection des défauts (capteur absent, données périmées)"],"Schéma-blocs v1"],
+[9,4,"Mar 01/12","Préparer le câblage",["Tableau de connexions vérifié sur la carte","LED + résistance, buzzer + transistor, masse commune","Pas de montage sous tension"],"Tableau de câblage + schéma"],
+[10,5,"Mer 02/12","Inventaire du laboratoire",["Carte, capteurs, câbles, composants, multimètre : référence, quantité, état, photo","Accessoires oubliés : câble USB data, condensateurs, boîtier","Liste d’achats priorisée"],"Inventaire réel + liste d’achats"],
+[11,5,"Jeu 03/12","Protocole expérimental",["Essais séparés : capteur seul, répétabilité, IR, particules, T/H, débranché, perte Wi-Fi","Variables, durée, ≥ 10 répétitions, méthode de référence"],"Tableau de protocole"],
+[12,5,"Ven 04/12","Données et logique",["CSV : timestamp, temp_C, humidity_pct, pm1, pm2_5, pm10, flame_DO, flame_AO, sensor_status, alert_state","Filtrage + fusion avec persistance et hystérésis","États : NORMAL, SURVEILLANCE, ALERTE À VÉRIFIER, DÉFAUT TECHNIQUE"],"CSV + diagramme d’états"],
+[13,6,"Sam 05/12","Dossier technique v0.1",["Regrouper tous les documents","BOM complète avec prix DZD, fournisseur, priorité","Page risques et limites"],"Dossier technique v0.1"],
+[14,6,"Dim 06/12","Bilan et suite",["Présentation de 5 minutes","Décisions à valider, matériel à récupérer ou acheter","Tâches terminées / partielles / bloquées + plan d’assemblage"],"Dossier + présentation + plan"]
+];
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.innerHTML=h;return e}
+D.forEach(function(d){var c=el("div","card");c.style.setProperty("--c",P[d[1]][1]);
+c.innerHTML='<h3><span class="day">J'+d[0]+'</span>'+d[3]+'</h3><div class="date">'+d[2]+' · '+P[d[1]][0]+'</div><ul>'+d[4].map(function(t){return"<li>"+t+"</li>"}).join("")+'</ul><div class="proof">Preuve : '+d[5]+'</div>';
+document.getElementById(d[0]<=7?"w1":"w2").appendChild(c)});
+var cnt={};D.forEach(function(d){cnt[d[1]]=(cnt[d[1]]||0)+1});
+for(var k in P){var s=el("span");s.style.flex=cnt[k];s.style.background=P[k][1];document.getElementById("band").appendChild(s);
+document.getElementById("legend").appendChild(el("span","",'<i style="background:'+P[k][1]+'"></i>'+P[k][0]))}
+var C=["Cahier des charges terminé","Fiche ESP32-S3 vérifiée (variante identifiée)","Fiches KY-026, PMS5003 et SHT31 terminées","Décision MLX90640 documentée","Architecture dessinée","Brochage vérifié sur la carte réelle","Schéma électrique préliminaire","Inventaire du laboratoire terminé","BOM priorisée avec prix DZD","Protocole expérimental rédigé","CSV et états du système définis","Page risques et limites rédigée","Dossier v0.1 sauvegardé + copie","Présentation de 5 minutes prête"];
+var st={};try{st=JSON.parse(localStorage.getItem("chk")||"{}")}catch(e){}
+function upd(){var n=0;C.forEach(function(_,i){if(st[i])n++});document.getElementById("prog").textContent="("+n+"/"+C.length+")"}
+C.forEach(function(t,i){var li=el("li"),lb=el("label"),cb=document.createElement("input");cb.type="checkbox";cb.checked=!!st[i];
+cb.onchange=function(){st[i]=cb.checked;try{localStorage.setItem("chk",JSON.stringify(st))}catch(e){}upd()};
+lb.appendChild(cb);lb.appendChild(document.createTextNode(t));li.appendChild(lb);document.getElementById("chk").appendChild(li)});
+upd();
+</script>
+</body>
+</html>
