@@ -1,0 +1,7 @@
+- **Function:** Supply clean test water to the reservoir and remove sediment.
+- **Components:** External jerrycan, manual isolation valve, coarse strainer, sediment cartridge and housing, hoses, fittings, removable support.
+- **Flow:** Source → isolation valve → strainer → transfer pump (Module 02) → cartridge filter → reservoir (Module 03).
+- **Interfaces:** A → pump inlet; B ← pump outlet; C → reservoir inlet. No electrical connection.
+- **CAD:** Provisional 400 × 220 mm baseplate; actual dimensions and fittings must be confirmed.
+- **Status:** Concept only. Verify hardware availability, pump/filter pressure ratings, flow, mounting clearance and leak-free operation before integration.
+- **Fallback:** Use a compatible strainer with clean test water; model fine filtration separately if the cartridge is unavailable.
