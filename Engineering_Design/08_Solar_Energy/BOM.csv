@@ -1,0 +1,35 @@
+ID,Item,Qty,Specification,Availability or substitute,Mount or interface
+08-01,Existing solar panel,1,Approx 5 V 2 W 200 x 100 mm; verify Vmp Imp Voc Isc and output type,User has panel unconfirmed ratings,Tilt holder
+08-02,Commercial protected 1S Li-ion pack,1,3.7 V nominal 4.2 V full for selected chemistry; pack capacity and charge discharge limits verified,Not confirmed; known protected commercial equivalent only,Pack cradle
+08-03,Loose lithium ion cells,3,User owned; unidentified capacity chemistry and condition; excluded from live design,Do not assemble or connect until qualified by competent battery specialist,Not installed
+08-04,Commercial solar-compatible 1S power-path charger,1,BQ25185-class adjustable charge current; verify PV loaded voltage and pack chemistry; thermal sensing as supported,Unconfirmed; qualified commercial equivalent,Power enclosure
+08-05,5 V boost or buck-boost regulator,1,Input covers charger LOAD output; 5 V 1 A provisional continuous with measured margin,Unconfirmed; verify regulator and UVLO,Logic branch
+08-06,INA219 PV shunt monitor,1,Calibrated low-current input; address 0x41 if I2C used with M07 PCA9685,User may own; multimeter alternative,PV input
+08-07,Temperature sensing accessory,1,Pack-approved thermistor compatible with charger if required,Use actual pack/charger manufacturer recommendation,Pack/charger
+08-08,PV input connector,1 set,Polarity keyed; match panel output type,Commercial,PV to charge branch
+08-09,Protected pack connector,1 set,Match manufactured pack; verify pin polarity,Use supplied keyed connector,Charger BAT
+08-10,5 V logic output connector,1 set,Keyed rated for measured current,Commercial,Module 07 logic
+08-11,5 V fallback connector,1 set,From existing M07 5 V buck or isolated adapter,Commercial,M07 source selection
+08-12,Break-before-make source selector,1,Rated for logic rail current; no overlap/current backfeed,Commercial or approved power mux,M07 logic
+08-13,Logic branch fuse holder and fuse,1 set,DC rated; pick after regulator and cable verified,Commercial,Protected 5 V branch
+08-14,Pack protection or battery-side fuse,1 set,As required by pack and charger documentation; no bypass of built-in protection,Commercial pack protection retained,Battery harness
+08-15,External 12 V regulated power source,1,Current-limited bench supply or qualified DC supply; select from measured combined peak/inrush,Unconfirmed; lab supply fallback,Direct to M07 actuator bus
+08-16,External 12 V power harness,1 set,DC rated connector wire and fuse; coordinated with M07 M08 supply rating,Shared M07 power inlet count once,Actuator branch
+08-17,Main actuator fuse/disconnect,1 set,DC ratings per source and cable measured load,Shared M07 BOM count once,External actuator supply
+08-18,Separate converter for MPPT study,1,Existing 150 W advertised unit only if input range and topology suit 5 V panel,User may own; compatible test converter or simulation,Independent experiment tray
+08-19,Rated resistive test load,1 set,Power resistor or electronic load correctly rated for panel output,Lab availability pending,MPPT test output
+08-20,Multimeter or current/voltage meter,1 set,Measure open circuit voltage and loaded operating values within instrument ratings,Lab instrument,PV test
+08-21,PV bracket baseplate,1,440 x 240 x 6 mm nominal stiff sheet,Local fabrication,Chassis
+08-22,Tilt support feet,4,Match panel frame; nominal 25 degrees,Metal or fabricated,Panel
+08-23,Panel supports and rails,2 sets,Two front/rear support pairs; adjust after measuring actual panel,Metal/fabricated,Panel
+08-24,Panel frame/retainers,1 set,Do not drill or damage laminate; use frame-compatible clamps,Commercial or fabricated,Holder
+08-25,Dry power enclosure,1,190 x 160 x 68 mm concept removable lid; ventilation and weather protection validated,Commercial or fabricated,Chassis
+08-26,Pack cradle and straps,1 set,Match protected pack shape; no compression puncture or overheating,Commercial or fabricated,Enclosure
+08-27,Charger/monitor/regulator standoffs,1 set,Insulated as required; match board holes,Commercial,Enclosure
+08-28,Independent experiment tray,1,190 x 50 mm concept nonconductive or insulated heat-safe fixture,Local fabrication,Separate converter/load
+08-29,Heat-safe resistor mounting,1,Rated power resistor mount away from battery and plastic,Commercial or fabricated,Experiment
+08-30,Cable glands and strain relief,1 set,Match actual cable diameters,Commercial,Enclosure
+08-31,Low current wiring and connectors,1 lot,Wire ampacity and voltage drop verified; polarity keyed,Commercial,PV logic pack
+08-32,High current wiring and crimp terminals,1 lot,Match external supply and measured load; protected,Shared M07 harness counted once,Actuator
+08-33,Mounting hardware,1 lot,M3/M4/M6 screws washers nuts and cable clamps,Commercial,Base and enclosure
+08-34,Terminal covers and labels,1 set,PV BAT 5V OUT fallback and external 12V distinct keyed connections,Commercial,Enclosure and source
