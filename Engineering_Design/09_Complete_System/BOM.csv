@@ -1,0 +1,43 @@
+ID,Category,Item,Quantity,Unit,Specification / interface,Status / note
+09-01,Mechanical,Wet deck,1,pc,1230 x 1115 x 8 mm concept plate,Material and thickness to be structurally verified
+09-02,Mechanical,Dry deck,1,pc,490 x 1115 x 8 mm concept plate,Removable and isolated from spill path
+09-03,Mechanical,Transverse frame extrusion,3,pc,1760 mm length x 40 mm profile,Verify stiffness and joint loads
+09-04,Mechanical,Longitudinal frame extrusion,4,pc,1115 mm length x 40 mm profile,Verify support under module plates
+09-05,Mechanical,Frame legs,6,pc,184 mm long x 40 mm profile,Verify stability and load
+09-06,Mechanical,Non-slip leveling feet,6,pc,65 mm concept,Load rated
+09-07,Mechanical,Frame gussets and end brackets,1,lot,Match chosen extrusion or bolted steel frame,Quantity from final frame construction
+09-08,Mechanical,T-nuts bolts washers locknuts,1,lot,Match extrusion and M01–M08 actual mounting holes,Provisional final pattern TBD
+09-09,Mechanical,Module plate fastening hardware,1,lot,M5/M6 as measured; captive/removable,Count shared module fasteners once
+09-10,Mechanical,Drip/splash divider,1,pc,1100 x 250 mm concept panel,Nonconductive or appropriately bonded; grommeted low routing slots and splash baffles
+09-11,Mechanical,Divider brackets,3,pc,Match frame,Verify rigidity
+09-12,Mechanical,Drain access opening,1,feature,48 mm nominal through wet deck,Deburr and verify no rail interference
+09-13,Hydraulic,Removable catch container,1,pc,330 x 265 x 135 mm CAD envelope nominal 11 L,Use adequately sized catch container; verify usable volume and no overflow
+09-14,Hydraulic,A reinforced suction jumper,0.3,m,10 mm provisional ID rated for suction,Measure flexible service loop; shared M02 BOM
+09-15,Hydraulic,B reinforced pressure jumper,0.3,m,10 mm provisional ID rated for max M02 pressure,Shared M02 BOM
+09-16,Hydraulic,C outlet jumper,0.3,m,10 mm nominal ID free discharge at neck,Shared M01/M03 BOM
+09-17,Hydraulic,D suction jumper,0.7,m,10 mm provisional ID vacuum rated; no kink,Shared M03/M04 BOM
+09-18,Hydraulic,E pressure jumper,0.4,m,10 mm provisional ID; rated for verified maximum pressure,Shared M04/M05 BOM
+09-19,Hydraulic,R full-flow bypass return hose,2,m,Matched to bypass capacity; free discharge above neck,Shared M04 BOM; verify actual pressure rating
+09-20,Hydraulic,R hose return support,1,set,Open independent support; no bottle sealing,Verify clearance with C and floats
+09-21,Hydraulic,Drain extension,0.3,m,25 mm ID provisional; gravity fall,Shared M03 BOM and capacity test
+09-22,Hydraulic,Detachable unions,6,set,A B C D E R; compatible seal and thread,Use approved module unions where present
+09-23,Hydraulic,Rated hose clamps / fittings,1,lot,Two per barbed joint plus spares; match OD,Audit module BOM before purchase
+09-24,Hydraulic,Hose supports & cushioned clips,1,lot,Match hose OD and route; no crush or kinks,Verify bending radius
+09-25,Electrical,12 V main feed and return,1,pair,Size by measured inrush / ampacity / voltage drop,External source to M07; fuse near source
+09-26,Electrical,CH1 pump harness,1,set,Two conductors keyed high-current connector; approx 2.5 m CAD route,Size after measuring pump
+09-27,Electrical,CH2 pump harness,1,set,Two conductors keyed high-current connector; approx 1.1 m CAD route,Size after measuring pump
+09-28,Electrical,CH3/4 valve harness,2,set,Keyed coil connectors; fused branch via M07,Confirm coil current and suppression
+09-29,Electrical,Servo supply and four PWM harnesses,1,set,Separate 6 V distribution and common reference; no power via controller,Measured servo peak sizing
+09-30,Electrical,Sensor tower harness,1,set,3.3 V / 5 V / GND / SDA / SCL / DHT data,Keep I2C short; buffer or relocate interface if signal integrity fails
+09-31,Electrical,Reservoir level harness,1,set,LOW FULL GND to protected GPIO,Test contacts and fail-safe semantics
+09-32,Electrical,Pressure transducer harness,1,set,5 V GND analog; shield if necessary; divider at M07,Verify actual sensor voltage
+09-33,Electrical,Source-wet interlock and harness,1,set,Compatible sensor plus protected input,Not yet confirmed; required for dry run prevention
+09-34,Electrical,P5 logic harness,1,set,Keyed regulated 5 V/GND; selector; optional INA219 SDA/SCL,Verify no backfeed; shared M08 BOM
+09-35,Electrical,Cable loom sleeves / glands / strain relief,1,lot,Separate power and signals; verify enclosure entry,No water pooling
+09-36,Electrical,Physical disconnect and E-stop contactor,1,set,DC rated and manually reset; branch fuses,Shared M07 BOM; do not duplicate
+09-37,Electrical,Regulated 12 V supply,1,pc,20 A planning candidate ONLY after measured startup/servo peaks,External dry-side supply; shared M08
+09-38,Electrical,Protected matched 1S pack and charger,1,set,Verified chemistry voltage current and manufacturer protection,Shared M08; no unidentified loose cells
+09-39,Electrical,Labels heatshrink and keyed connector markers,1,lot,Mark A B C D E R P5 CH1–4 and safety switch,Required for team assembly
+09-40,Test,Multimeter current meter or rated shunt,1,set,Measure rail drop and inrush within instrument rating,Lab equipment
+09-41,Test,Pressure gauge and flow measurement,1,set,Rated pressure gauge; measured collection volume/time,Use M04 gauge if verified
+09-42,Test,Water-only test accessories,1,lot,External clean water source; splash containment; safe simulated optical target,No live-fire testing
