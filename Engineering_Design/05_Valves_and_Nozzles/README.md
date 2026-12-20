@@ -1,0 +1,7 @@
+- **Function:** Split M04 pressurized outlet E into two independent 200 mm water lances with pan/tilt movement; stationary 12 V normally closed valves.
+- **Hydraulics:** E → T manifold → NC valves → flexible loops → nozzles. Target 1.5 L/min per nozzle near 2 bar nozzle pressure; confirm actual pump curve, valve Kv ≥0.20 m³/h for ≤0.2 bar drop, nozzle chart, rated fittings and hose. Retain M04 bypass and pressure protection.
+- **Mechanics:** Concept plate 460 × 320 × 6 mm; two bearing-supported pan tables and tilt yokes, 280 mm pivot spacing, removable clamps, provisional pan ±30°, tilt 0–40°. Measure real parts and validate mechanical clearances, hose bend radius, travel stops, load and torque before machining.
+- **Electrical:** Fused 12 V valve branch (CH3/CH4; MOSFET drivers and flyback), regulated 6 V servo rail rated for measured concurrent peak (provisionally 10 A), four PWM signals, common reference ground and strain relief; never power motors from MCU pins.
+- **Control:** Central detector supplies target position; calibrate both pivot coordinate frames. Aim, open valve, then enable M04; stop pump before last valve closes. Low-water, timeout, pressure or detection fault inhibits spraying; use supervised water-only tests and an exclusion zone.
+- **Availability:** Verify actual valves/nozzles/servos and hose before purchase; one physical turret and simulated second turret acceptable for V1. See BOM.csv.
+- **CAD:** Reference envelope only, not validated fabrication drawings or wildfire-ready equipment.

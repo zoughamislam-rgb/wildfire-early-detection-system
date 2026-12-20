@@ -1,0 +1,36 @@
+ID,Item,Qty,Specification,Availability or substitute,Mount or interface
+05-01,12 V NC water solenoid valve,2,Zero minimum pressure; Kv >=0.20 m3/h; continuous-duty; rating above M04 maximum transient pressure,Unconfirmed; mock valve for dry demo,Fixed brackets
+05-02,Metal gear position servo,4,DS3218-class 15-20 kgf cm reference at rated voltage; verify continuous load and current,Unconfirmed; equivalent tested servo or simulate second turret,Two pan and two tilt
+05-03,Spray lance pipe,2,200 mm tube; 9 mm provisional ID; pressure rated,Metal or rated rigid tubing,Tilt cradle
+05-04,Replaceable spray nozzle,2,1.5 L/min at approximately 2 bar by OEM chart,Unconfirmed; garden nozzle only if pressure/flow verified,Lance tip
+05-05,Baseplate,1,460 x 320 x 6 mm concept aluminum or stiff sheet,Locally cut if available,Shared chassis
+05-06,Pan servo support frame,2,104 x 98 mm footprint plus support posts,3D print or fabricated metal after load test,Base
+05-07,Pan turntable disk,2,84 mm diameter,Printed prototype or metal,Pan bearing
+05-08,Pan bearing set,2,Turntable bearing matched to actual assembly,Unconfirmed; mechanical lazy Susan or equivalent,Stationary frame
+05-09,Tilt U-yoke arms,4,Two per turret; reinforced,Print or metal,Pan disk
+05-10,Tilt pivot axle,2,10 mm provisional shaft,Metal rod,Yoke
+05-11,Tilt support bearing,4,10 mm provisional ID,Unconfirmed; bushing alternative,Two per axle
+05-12,Servo horn/coupler,4,Match spline to purchased servo,Servo supplied or purchased,Motor/pivot
+05-13,Lance cradle,2,Custom bracket,Print or metal,Tilt shaft
+05-14,Lance clamp,4,Match tube OD,Printed or commercial,Two per lance
+05-15,Valve foot bracket,2,Match actual body,Print or metal,Chassis plate
+05-16,T manifold,1,Match rated M04 hose and adapter threads,Commercial water fitting,E inlet
+05-17,90 degree elbow,2,Match hose ID and pressure,Commercial,Manifold branches
+05-18,Pressure hose,1 lot,Provisional 1.5 m total; ID 10 mm; reinforced; rated above max transient,Confirm M04 interface and bend radius,Manifold plus flexible loops
+05-19,Barbed/thread adapters,6,2 per valve plus 1 per lance; verify thread,Commercial,Water junctions
+05-20,Detachable union,1,Nominal 10 mm hose interface; match M04 E,Do not duplicate if supplied by M04,Supply inlet
+05-21,Nozzle coupling,2,Match actual nozzle and pipe thread,Commercial,Tip
+05-22,Hose clamps,12,Match actual hose/barb; rated,Commercial,All hose joints; verify quantity after build
+05-23,Manifold supports/clips,3,Match hose OD,Print or commercial,Plate
+05-24,Chassis fastener set,4,M6 bolt washer nut,Commercial,Baseplate
+05-25,Mechanical fastener assortment,1 lot,M3/M4/M5 bolts washers locknuts; verify actual patterns,Commercial,Brackets and holders
+05-26,Travel stops,4 pairs,Adjustable stops for each axis,Printed or metal,Yokes/turntables
+05-27,6 V buck/BEC,1,10 A provisional concurrent peak; input compatible with battery bus,Shared M07/power BOM if provided,Dry electronics area
+05-28,Valve driver channel,2,12 V logic compatible rated MOSFET + flyback,Shared M07 PCB; do not double count,CH3/CH4
+05-29,Fuse and holder,2,Separate servo and valve branches; size after current/wire measurement,Shared power distribution if supplied,12 V distribution
+05-30,Servo harness,4,3-wire connector and extension sized to current,Commercial,PWM + 6 V + ground
+05-31,Valve harness,2,2-wire keyed connector sized to measured current,Commercial,12 V + switched return
+05-32,Power and PWM connector set,1 lot,Separate high-current and signal connections; strain relief,Commercial,Dry side
+05-33,Cable clips and sleeve,1 lot,Flexible service loops,Commercial or print,Moving wiring
+05-34,Thread seal or gasket set,1 lot,Compatible with actual fittings and water,Commercial,Threaded joints only
+05-35,Splash shield,1,Non-sealing protective dry-side cover,Optional fabricated plastic,Electronics side
