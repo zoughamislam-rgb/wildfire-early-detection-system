@@ -1,0 +1,8 @@
+- **Function:** Reuse an available cylindrical 5 L PET drinking-water bottle as a vented intermediate reservoir. Concept targets: FULL 4 L; LOW 1 L; usable 3 L. Calibrate actual bottle.
+- **Hydraulics:** M01 C discharges freely above the open neck; M04 D draws through a removable 10 mm ID provisional dip tube. Use compatible self-priming pump; verify suction/flow.
+- **Level control:** Dual-point vertical dry-contact float assembly on open bridge; LOW closes wet, FULL opens wet. Confirm float dimensions, polarity, trip volumes and free motion.
+- **Electronics:** LOW/FULL/GND to protected 3.3 V GPIO on M07; two pull-ups, series resistors and filter capacitors. No 12 V at sensors.
+- **Safety:** Open neck, not pressure-tight. Catch tray and downward 25 mm ID provisional drain to an adequately sized external catch container; test at maximum inflow. Supervised testing only, refill timeout, source interlock, stop on fault; no simultaneous pumping in V1.
+- **Mounting:** Removable 260 × 240 mm baseplate, cradle rails, pads and two wide straps; avoid crushing thin PET. No holes in bottle wall.
+- **Validation:** Confirm actual bottle bore (44 mm assumed), neck outside diameter, float insertion clearance, suction tube dimensions, wet testing, overflow routing and capacity. Concept CAD, not production geometry.
+- **BOM:** Refer to BOM.csv. Shared interface parts counted once.
