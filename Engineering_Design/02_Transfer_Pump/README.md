@@ -1,0 +1,7 @@
+- **Function:** Refill the main reservoir with clean test water; target 5 L/min through the filtration circuit.
+- **Pump:** Provisional 12 V self-priming diaphragm pump; EF2200-class reference, actual model unconfirmed.
+- **Hydraulics:** Module 01 port A → pump inlet; pump outlet → port B → cartridge filter → reservoir.
+- **Electrical:** Fused 12 V supply, protected driver CH1, ESP32 refill command; confirm actual running/startup current.
+- **Control:** Start at valid LOW level, stop at FULL or fault; inhibit dry-source operation.
+- **Mounting:** Removable horizontal, vibration-isolated bracket; 160 × 250 mm concept baseplate, dimensions provisional.
+- **Validation:** Confirm availability, operating flow/pressure and compatible hoses, fittings, supply and protection before integration. Smaller pump is a slower fallback only.

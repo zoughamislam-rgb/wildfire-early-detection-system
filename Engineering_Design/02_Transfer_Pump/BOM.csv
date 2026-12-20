@@ -1,0 +1,24 @@
+Item_ID,Category,Component,Quantity,Unit,Provisional_specification,Interface_or_location,Requirement,Notes
+M02-H01,Hydraulic,12 V DC diaphragm pump,1,pc,EF2200-class; 5 L/min installed target; actual model unconfirmed,Module 02,Required,"Confirm availability, pressure curve, current, port type"
+M02-H02,Hydraulic,Reinforced flexible suction hose,0.6,m,10 mm ID provisional; vacuum-rated; length to suit,M01 A to M02 inlet,Required,Confirm hose ID and routing
+M02-H03,Hydraulic,Reinforced flexible discharge hose,0.6,m,10 mm ID provisional; working pressure above verified maximum,M02 outlet to M01 B,Required,Confirm hose ID and pressure rating
+M02-H04,Hydraulic,Filtered-water hose,0.8,m,10 mm ID provisional; pressure-rated; length to suit,M01 C to M03 inlet,Shared interface,Count once in master BOM
+M02-H05,Hydraulic,Plastic male NPT to hose barb adapter,2,pc,3/8 inch MNPT to 10 mm barb for threaded reference pump,Pump ports,Required if not supplied,Confirm exact port type; do not substitute BSP thread
+M02-H06,Hydraulic,Stainless steel hose clamp,4,pc,Sized to actual hose OD,A and B hose ends,Required minimum,Additional clamps for inline unions and C hose; count once
+M02-H07,Hydraulic,Detachable inline hose union,2,pc,10 mm provisional; suction/pressure compatible,A and B,Recommended,If barbed union used add four clamps; count once
+M02-H08,Hydraulic,Compatible thread sealant,1,pack,Pump manufacturer approved; use sparingly,Threaded fittings,Conditional,Not needed for fittings sealed by O-rings
+M02-H09,Hydraulic,Reservoir inlet fitting,1,pc,Match C hose and actual reservoir,M03 inlet,Shared interface,Count in Module 03; confirm before purchasing
+M02-M01,Mechanical,Aluminium removable baseplate,1,pc,250 x 160 x 6 mm provisional,Shared chassis,Required,Manufacture after actual mounting dimensions confirmed
+M02-M02,Mechanical,Pump mounting bracket,2,pc,"Aluminium, custom; match actual pump",Pump to baseplate,Conditional,Use factory pump feet directly if possible
+M02-M03,Mechanical,Rubber vibration isolator,4,pc,Compatible with mounting arrangement,Pump feet,Required if not supplied,Do not compress factory rubber feet
+M02-M04,Mechanical,Pump mount fastener set,4,set,"Bolts, washers, locknuts; size per pump drawing",Pump to bracket/baseplate,Required,Confirm manufacturer mounting hole size
+M02-M05,Mechanical,Chassis fastener set,4,set,"M6 provisional; bolts, washers and locknuts",Baseplate to chassis,Required,Confirm actual chassis and plate hole pattern
+M02-M06,Mechanical,Rubber-lined P clip,4,pc,Sized to hose OD; include fastener,Hose support,Recommended,Avoid loads on pump ports
+M02-M07,Mechanical,Rubber baseplate isolation pad,4,pc,18 x 18 mm concept envelope,Baseplate to chassis,Optional,Use only if stable and secure
+M02-E01,Electrical,Red insulated copper power wire,1,m,2.5 mm2 provisional; length and ampacity to suit,12 V branch,Required,Confirm voltage drop and actual current
+M02-E02,Electrical,Black insulated copper power wire,1,m,2.5 mm2 provisional; length and ampacity to suit,Pump return,Required,Confirm voltage drop and actual current
+M02-E03,Electrical,Detachable two-pin power connector,1,pair,DC current rating above verified operating and startup requirements,Pump harness,Required,Use suitable keyed connector
+M02-E04,Electrical,DC fuse and holder,1,set,Rating per actual pump label; appropriately DC rated,Protected 12 V branch,Required if not supplied,Coordinate with cable and upstream protection
+M02-E05,Electrical,DC motor driver channel,1,channel,CH1; suitable inductive transient protection and startup rating,Module 07 controller PCB,Shared interface,Count in controller BOM only
+M02-E06,Electrical,Manual DC safety disconnect,1,pc,Appropriately DC rated for branch and fuse,Power branch,Required,Accessible during service
+M02-E07,Electrical,Wiring accessory kit,1,set,"Heat shrink, crimp terminals, cable ties and strain relief",Pump harness,Required,Keep wiring away from water and hot surfaces
