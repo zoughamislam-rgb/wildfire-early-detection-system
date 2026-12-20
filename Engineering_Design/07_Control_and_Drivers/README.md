@@ -1,6 +1,0 @@
-- **Function:** Read level/alert/flow signals and switch protected actuator channels. Log via USB serial first.
-- **Interfaces:** M03 LOW/FULL, M06 FIRE_DO/optional FLOW_PULSE; CH1 transfer, CH2 intervention, CH3 optional valve.
-- **Supply:** M08 fused actuator rail and a separately regulated controller feed, or USB only for the logic board.
-- **Behavior:** Valid LOW requests refill and inhibits spray. Faults de-energize affected outputs; never run both pumps at once.
-- **Validation:** Use dummy loads first; verify reset OFF, local arming, interlocks and hard stop before clean-water integration.
-- **Files:** [Study](STUDY.md) · [BOM](BOM.csv) · [image](Module_07_Control_and_Drivers.png) · [CAD](Module_07_Control_and_Drivers.step).

@@ -1,5 +1,0 @@
-- **Purpose:** Combine the eight subsystem STEP models on one provisional integration bench.
-- **Water:** M01/02 → M03 → M04 → optional M06 measuring spool → M05.
-- **Controls:** M03/M06 signals enter M07. M08 powers protected actuator circuits; the solar demo stays separate.
-- **Verification:** Geometric model only. Run dry-fit, pressure/flow, interlock and electrical checks before any live demonstration with water.
-- **Files:** [Integration study](STUDY.md) · [Interfaces](INTERFACES.csv) · [Shared BOM](BOM.csv) · [image](Module_09_Master_Assembly.png) · [CAD](Module_09_Master_Assembly.step).

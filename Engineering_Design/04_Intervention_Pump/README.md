@@ -1,6 +1,0 @@
-- **Function:** Deliver clean test water from M03 to the single M05 demonstration nozzle.
-- **Candidate:** Everflo EF1000-class 12 V self-priming diaphragm pump; availability and installed duty point unconfirmed.
-- **Interfaces:** M03 port D → suction; discharge E → optional M06 measuring spool → M05. Protected M07 CH2 on M08 fused actuator rail.
-- **Mount:** Removable 245 × 155 mm concept plate; measure real pump, unions and strain relief before drilling.
-- **Validation:** Confirm prime, compatible pressure ratings, installed flow and startup current with supervision. No simultaneous pumps.
-- **Files:** [Study](STUDY.md) · [BOM](BOM.csv) · [image](Module_04_Intervention_Pump.png) · [CAD](Module_04_Intervention_Pump.step).
