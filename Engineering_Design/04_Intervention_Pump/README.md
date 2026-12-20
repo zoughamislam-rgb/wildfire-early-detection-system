@@ -1,0 +1,8 @@
+- **Function:** Separate EF2200-class 12 V self-priming pump feeds two movable M05 nozzles; 3–5 m demonstration target, not validated.
+- **Hydraulics:** M03 D → suction; regulated pressure outlet E → M05 manifold. Start around 2 bar; full-flow bypass R returns freely above M03 open neck on separate support.
+- **Protection:** Rated fittings, hose, gauge and regulator; verify actual shutoff pressure, overpressure protection, safe return capacity and leak-tightness. Never pressurize bottle; stop pump if no nozzle demand.
+- **Electrical:** Fused 12 V CH2, rated driver and transient protection; pressure transducer to protected M07 ADC; verify startup current, fuse and wiring.
+- **Control:** M03 LOW/fault inhibits CH2; open selected M05 valve before starting; stop pump before closing last valve; no simultaneous M02/M04 pumping in V1.
+- **Mounting:** Removable 330 × 300 × 6 mm concept plate beside nozzle mechanism; supports, rubber mounts, clamps, unions and connectors. Verify actual reference parts.
+- **Validation:** Confirm pump availability, priming lift, actual curve, pressure/flow regulation, bypass capacity, nozzle fit and water-only supervised spray tests. Not wildfire-ready.
+- **BOM:** See BOM.csv; shared interface items counted only once.
