@@ -1,0 +1,9 @@
+Item,Qty,Status,Interface or verification
+EF1000-class 12 V pressure pump,1,reference only,Verify delivered model and its duty curve
+Suction hose and adapter,1 set,unconfirmed,Fit M03 D and exact pump thread; no suction leak
+Pressure-rated discharge hose and union,1 set,unconfirmed,Fit E and M06/M05; verify working and transient rating
+Clamps seals and strain relief,1 set,unconfirmed,Match tubing and thread standard
+Removable baseplate and isolators,1 set,concept,245 x 155 mm plate; use real mounting drawing
+Pump-to-driver cable and keyed plug,1 set,unconfirmed,CH2; rating to follow measured startup
+Pressure-control or relief hardware,as required,pending design,Verify from selected pump and complete hydraulics
+Protected driver and branch fuse,shared,M07/M08,Do not double-count

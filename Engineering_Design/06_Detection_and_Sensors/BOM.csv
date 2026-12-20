@@ -1,0 +1,9 @@
+Item,Qty,Status,Interface or verification
+KY-026-type optical module,0 or 1,reference optional,Verify board supply output polarity and enclosure clearance
+Dry sensor bracket and splash shield,1 set,concept,Keep outside spray and separate from wet instruments
+Rated tube tee and quick disconnects,1 set,unconfirmed,M04 E to M05; agree fitting thread and pressure
+WIKA 111.10-family mechanical gauge,0 or 1,reference optional,Measure range and confirm suitable damping
+Digmesa FHK G1/4-family flow pickup,0 or 1,reference optional,Check pressure drop and low-flow calibration
+Bypass spool with compatible pressure rating,1,baseline if no meter,Match hose and gauge tee
+Graduated vessel and stopwatch,1 set,lab equipment,Timed flow calibration
+Protected logic harnesses,1 set,design,M07 FIRE_DO and optional FLOW_PULSE

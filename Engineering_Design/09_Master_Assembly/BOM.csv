@@ -1,0 +1,7 @@
+Item,Qty,Status,Interface or verification
+Integration support bench or chassis,1,concept only,Layout envelope not a fabrication template
+Rigid module brackets and fastening hardware,1 per module,check module BOMs,Select only after measuring real parts
+Wet catch basin and spill routing,1 set,unconfirmed,Separate external drain from dry zone and verify overflow capacity
+Routing saddles and strain relief,1 set,unconfirmed,Keep fluids away from electronics; preserve nozzle motion slack
+External bench power source,shared,M08,Not mounted to chassis
+Cable tags and port identifiers,1 set,concept,Match interfaces CSV; label both ends

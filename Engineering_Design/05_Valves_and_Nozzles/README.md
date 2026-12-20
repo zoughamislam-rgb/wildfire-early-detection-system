@@ -1,0 +1,6 @@
+- **Function:** One supervised, movable clean-water nozzle. Additional zones stay simulated.
+- **Interfaces:** Discharge E → optional M06 spool → optional normally closed valve → G nozzle. M07 reserves valve control and a separately powered pan actuator.
+- **Mount:** Extended tube on a supported pan yoke. Verify travel, hose slack and strain relief before wet tests.
+- **Baseline:** Prove one open path at fixed aim first. Movable mount does not imply autonomous targeting.
+- **Validation:** Aim only at a catch area; verify valves, pressure ratings, flow and travel with the actual parts.
+- **Files:** [Study](STUDY.md) · [BOM](BOM.csv) · [image](Module_05_Valves_and_Nozzles.png) · [CAD](Module_05_Valves_and_Nozzles.step).

@@ -1,0 +1,8 @@
+Item,Qty,Status,Interface or verification
+ESP32-S3 DevKitC-1,1,reference,Confirm revision and header mappings
+Dry box backplate lid and standoffs,1 set,concept,Keep away from wet side and provide service clearance
+Protected DC actuator channels,2 + 1 optional,unconfirmed,CH1 CH2 CH3; verify inrush and transients
+Sensor input conditioning and connectors,1 set,unconfirmed,3.3 V dry contacts and logic; verify fault polarity
+Power and signal glands with strain relief,1 set,unconfirmed,Segregated keyed harnesses
+USB data cable,1,lab equipment,USB serial and optional exclusive logic supply
+DC-rated hard stop and branch protection,shared,M08,Do not rely on software or double count protection

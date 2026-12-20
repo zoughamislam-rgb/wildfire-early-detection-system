@@ -1,0 +1,6 @@
+- **Function:** Distribute bench DC to M07 and demonstrate solar measurement on a physically separate small load.
+- **Baseline:** Fused 12 V actuator supply from an external current-limited bench source. Logic feed separately planned; selected board uses one input only.
+- **Solar:** Existing 5 V / 2 W candidate is for a small dummy load, not pump power. Battery and charging hardware are optional and unconfirmed.
+- **Measurement:** Low-current monitor for PV/logic only. Measure pump startup with appropriately rated equipment.
+- **Validation:** Verify wiring, protection, one-pump interlock and wet/dry separation. No battery or PV connection to the actuator rail in this baseline.
+- **Files:** [Study](STUDY.md) · [BOM](BOM.csv) · [image](Module_08_Solar_and_Energy.png) · [CAD](Module_08_Solar_and_Energy.step).

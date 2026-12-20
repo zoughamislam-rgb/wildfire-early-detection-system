@@ -1,0 +1,6 @@
+- **Function:** Separate fire-like alert demonstration from pressure/flow measurement. No localizing or automatic actuation.
+- **Dry interface:** 3V3/GND/FIRE_DO to M07 after pin and logic verification; simulated alert is the default.
+- **Wet interface:** M04 E → optional pressure tee / flow meter → M05. Bypass unverified meter; use timed collection.
+- **Mount:** Detachable optical coupon away from spray; removable wet spool with drip clearance.
+- **Validation:** Check false alerts with no live flame; compare flow against timed clean-water collection and verify actual part ratings.
+- **Files:** [Study](STUDY.md) · [BOM](BOM.csv) · [image](Module_06_Detection_and_Sensors.png) · [CAD](Module_06_Detection_and_Sensors.step).

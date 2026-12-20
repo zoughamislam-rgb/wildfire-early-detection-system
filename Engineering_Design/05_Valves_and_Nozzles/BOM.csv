@@ -1,0 +1,9 @@
+Item,Qty,Status,Interface or verification
+Water-rated interchangeable nozzle,1,unconfirmed,G outlet; match thread and measured duty point
+Tube and coupler,1 set,concept,Extended reach; keep supported
+Flexible pressure-rated hose,1 set,unconfirmed,E/F; leave motion clearance and strain relief
+Normally closed direct-acting water valve,0 or 1,optional,M07 CH3; no minimum differential assumption
+Single-axis base yoke pivot bearings and stops,1 set,concept,Manual positioning baseline; check clearances
+Hitec HS-311 class servo,0 or 1,reference only,Check stall/supply/torque; not load-bearing
+Matching clamps seals and bracket fasteners,1 set,unconfirmed,Verify actual mating components
+Regulated servo feed and fuse,shared optional,M08,Do not double-count
