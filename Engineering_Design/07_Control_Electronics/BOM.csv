@@ -1,44 +1,44 @@
-ID,Item,Qty,Specification,Availability or substitute,Mount or interface
-07-01,ESP32 DevKitC V4,1,WROOM-32E class; 3.3 V logic,Unconfirmed; equivalent ESP32 dev board with pinout revision,Carrier sockets
-07-02,Custom low-current carrier PCB,1,138 x 119 mm envelope only; schematic and layout by team,Perfboard or prototype breakout fallback,Signal bay
-07-03,ESP32 female header socket set,1 set,Match actual board pin count and spacing,Commercial,Carrier
-07-04,PCA9685 breakout,1,3.3 V VCC; I2C; four servo signal channels; OE accessible,Direct ESP32 PWM fallback,Carrier
-07-05,Protected pump motor driver,2,Pololu G2 18v17 class reference; 12 V; 3.3 V input; validate pump startup and compatibility,Locally available DC on/off driver rated for real load,CH1 CH2 power bay
-07-06,Solenoid MOSFET driver,2,3.3 V logic compatible; 12 V inductive load; default-off; verified coil current,Equivalent protected module,CH3 CH4 power bay
-07-07,Inductive transient protection,1 lot,Flyback or rated clamp per driver and coil; verify release time and pump compatibility,Integrated if documented,Actuators and contactor
-07-08,Regulated 5 V buck module,1,12 V input; 2 A provisional; verify rail ripple and temperature,Shared M08 specification count once,Logic bay
-07-09,Regulated 3.3 V supply,1,5 V input; 0.3 A provisional for sensors and PWM logic; verify thermal,Low noise buck or LDO,Logic bay
-07-10,6 V BEC buck module,1,10 A provisional transient allowance; rated continuous current to be verified,Shared M05 M08 item count once,Switched actuator bay
-07-11,DC actuator contactor,1,12 V coil; DC contacts rated for combined inrush and interrupt current; auxiliary contact,Select after current tests,Actuator bus
-07-12,Emergency stop switch,1,Latching NC contact rated for coil control; not directly switching unknown load current,Commercial,Front panel
-07-13,Manual arm/reset pushbutton,1,Normally open; manual-reset coil latch circuit independent of firmware,Commercial,Front panel
-07-14,Manual authorization pushbutton,1,Normally open 3.3 V input,Commercial,Front panel
-07-15,Contactor reset-latch and feedback circuitry,1 set,Hardwired seal-in or suitable manual-reset safety relay; protected dry auxiliary contacts,Electrical teammate validates circuit,Safety bay
-07-16,DC service disconnect,1,Rated for bus current and voltage; upstream isolation,Shared M08 if supplied,Accessible upstream
-07-17,DC branch fuse holders,5,Logic; CH1; CH2; CH3/4 valve branch; BEC; DC rated; fuses sized after test,Do not duplicate previous module fuses,Distribution
-07-18,DC fuse assortment,1 set,Match wire ampacity and inrush; never choose solely by rated watts,Commercial,Fuse holders
-07-19,Main fuse and holder,1 set,Near M08 source; DC interrupt rating adequate,Shared M08 count once,Upstream source
-07-20,DC negative distribution bar,1,Rated above combined peak; single reference return,Commercial,Power bay
-07-21,Servo power distribution terminal,1,Four independently wired 6 V/GND pairs; current rated,Commercial,Power bay
-07-22,Source wet interlock,1,Dry-contact float or qualified source-presence sensor; fail-safe polarity tested,Manual source check alone only supervised dry simulation,M01/source input
-07-23,Input pull-up resistors,1 lot,4.7 to 10 kOhm provisional for dry contacts DHT status,Commercial,Carrier
-07-24,Input series resistors and RC capacitors,1 lot,Debounce and transient protection; verify GPIO levels,Commercial,Carrier
-07-25,Pressure divider resistors,2,15 kOhm 1 percent each; 1:1 attenuation for 0.5–4.5 V signal,Commercial,ADC1 GPIO35
-07-26,Pressure ADC filter capacitor,1,100 nF provisional; calibrate with pressure gauge,Commercial,GPIO35 input
-07-27,Driver default-state resistors,1 lot,External pulls force CH1–4 off and PCA OE high; verify module logic,Commercial,Carrier
-07-28,Logic buffer if required,1,3.3 V input compatible 5 V output; e.g. 74AHCT125; check servo signal specs,Conditional,Servo signal path
-07-29,Decoupling and bulk capacitors,1 lot,100 nF logic plus rail bulk per converter/driver datasheets,Commercial,Carrier and distribution
-07-30,I2C pullups,1 set,Effective 3.3 V pull-up verified incl M06 and PCA boards,Shared M06 counted once if already provided,SDA/SCL
-07-31,Enclosure and removable lid,1,360 x 280 x 112 mm nominal; splash-resistant selection and thermal analysis required,Commercial enclosure or fabricated,Chassis
-07-32,Insulating divider,1,Segregation between logic and power bay,Commercial or fabricated,Enclosure
-07-33,Mounting floor standoffs,1 lot,M2.5/M3; match actual boards; insulating where needed,Commercial,All boards
-07-34,Chassis flanges and fasteners,4 sets,M5/M6 as measured; locking nuts,Commercial,Chassis
-07-35,PCB screw terminal and keyed connectors,1 lot,Sensor tower 6-pin; level 3-pin; source 2-pin; pressure 3-pin; driver and status,Commercial,Carrier
-07-36,Actuator output connectors,5 sets,2 pump 2 valve 1 servo harness; adequate DC current and polarity,Shared existing harness connectors if supplied,Power bay
-07-37,Power input connectors,2 sets,Logic and fused actuator feed or split at approved upstream point,Rated hardware only,Front entry
-07-38,Cable glands,11,Size for actual cable OD; splash protection and strain relief,Commercial,Panel entry
-07-39,Signal harness and cable sleeve,1 lot,22–26 AWG candidate only; verify signal and supply current,Shared harnesses counted once,Logic bay
-07-40,High current copper wire and crimp lugs,1 lot,Size from measured peak and protected branch ampacity; do not route through carrier,Commercial,Power bay
-07-41,Labeling and terminal covers,1 lot,CH1–4; polarity; STOP; power rails; exposed terminal protection,Commercial,Enclosure
-07-42,Mounting screws and washers,1 lot,M2.5/M3/M4 per hardware,Commercial,Enclosure and drivers
-07-43,Heat sink/thermal mounting hardware,1 lot,Driver manufacturer recommended ventilation and isolation; verify temperature,Conditional,Power bay
+ID,Item,Qty,Specification,Availability or substitute,Mount or interface,"Shared_With"
+07-01,ESP32 DevKitC V4,1,WROOM-32E class; 3.3 V logic,Unconfirmed; equivalent ESP32 dev board with pinout revision,Carrier sockets,""
+07-02,Custom low-current carrier PCB,1,138 x 119 mm envelope only; schematic and layout by team,Perfboard or prototype breakout fallback,Signal bay,""
+07-03,ESP32 female header socket set,1 set,Match actual board pin count and spacing,Commercial,Carrier,""
+07-04,PCA9685 breakout,1,3.3 V VCC; I2C; four servo signal channels; OE accessible,Direct ESP32 PWM fallback,Carrier,""
+07-05,Protected pump motor driver,2,Pololu G2 18v17 class reference; 12 V; 3.3 V input; validate pump startup and compatibility,Locally available DC on/off driver rated for real load,CH1 CH2 power bay,"M02-E05 (CH1 only); M04-E04 (CH2 only)"
+07-06,Solenoid MOSFET driver,2,3.3 V logic compatible; 12 V inductive load; default-off; verified coil current,Equivalent protected module,CH3 CH4 power bay,"05-28 (CH3/4)"
+07-07,Inductive transient protection,1 lot,Flyback or rated clamp per driver and coil; verify release time and pump compatibility,Integrated if documented,Actuators and contactor,"05-28 (valve protection if not integrated); M04-E04 (CH2 protection if not integrated)"
+07-08,Regulated 5 V buck module,1,12 V input; 2 A provisional; verify rail ripple and temperature,Shared M08 specification count once,Logic bay,"06-36 (5 V rail provision; verify source architecture); M04-E07 (5 V rail provision; verify source architecture)"
+07-09,Regulated 3.3 V supply,1,5 V input; 0.3 A provisional for sensors and PWM logic; verify thermal,Low noise buck or LDO,Logic bay,"06-36 (3.3 V rail provision)"
+07-10,6 V BEC buck module,1,10 A provisional transient allowance; rated continuous current to be verified,Shared M05 M08 item count once,Switched actuator bay,"05-27 (same servo BEC)"
+07-11,DC actuator contactor,1,12 V coil; DC contacts rated for combined inrush and interrupt current; auxiliary contact,Select after current tests,Actuator bus,"09-36 (matching safety/distribution portion only)"
+07-12,Emergency stop switch,1,Latching NC contact rated for coil control; not directly switching unknown load current,Commercial,Front panel,"09-36 (matching safety/distribution portion only)"
+07-13,Manual arm/reset pushbutton,1,Normally open; manual-reset coil latch circuit independent of firmware,Commercial,Front panel,""
+07-14,Manual authorization pushbutton,1,Normally open 3.3 V input,Commercial,Front panel,""
+07-15,Contactor reset-latch and feedback circuitry,1 set,Hardwired seal-in or suitable manual-reset safety relay; protected dry auxiliary contacts,Electrical teammate validates circuit,Safety bay,"09-36 (matching safety/distribution portion only)"
+07-16,DC service disconnect,1,Rated for bus current and voltage; upstream isolation,Shared M08 if supplied,Accessible upstream,"08-17 (service disconnect portion only; verify rating); 09-36 (service disconnect portion only; verify rating); M02-E06 (conditional common disconnect; verify branch isolation needs); M04-E05 (conditional common disconnect; verify branch isolation needs)"
+07-17,DC branch fuse holders,5,Logic; CH1; CH2; CH3/4 valve branch; BEC; DC rated; fuses sized after test,Do not duplicate previous module fuses,Distribution,"05-29 (servo and valve holders only); 09-36 (matching safety/distribution portion only); M02-E04 (corresponding branch holder only); M04-E03 (corresponding branch holder only)"
+07-18,DC fuse assortment,1 set,Match wire ampacity and inrush; never choose solely by rated watts,Commercial,Fuse holders,"05-29 (servo and valve fuses only); 09-36 (matching safety/distribution portion only); M02-E04 (corresponding branch fuse only); M04-E03 (corresponding branch fuse only)"
+07-19,Main fuse and holder,1 set,Near M08 source; DC interrupt rating adequate,Shared M08 count once,Upstream source,"08-17 (main fuse/disconnect package overlap; confirm actual scope); 09-36 (main fuse/disconnect package overlap; confirm actual scope)"
+07-20,DC negative distribution bar,1,Rated above combined peak; single reference return,Commercial,Power bay,""
+07-21,Servo power distribution terminal,1,Four independently wired 6 V/GND pairs; current rated,Commercial,Power bay,""
+07-22,Source wet interlock,1,Dry-contact float or qualified source-presence sensor; fail-safe polarity tested,Manual source check alone only supervised dry simulation,M01/source input,"09-33 (same source-wet interlock sensor; mounting in M01)"
+07-23,Input pull-up resistors,1 lot,4.7 to 10 kOhm provisional for dry contacts DHT status,Commercial,Carrier,"06-24 (DHT pull-up if provided on either board); M03-E05 (level input pull-ups)"
+07-24,Input series resistors and RC capacitors,1 lot,Debounce and transient protection; verify GPIO levels,Commercial,Carrier,"M03-E06 (level input series resistors); M03-E07 (level input filter capacitors); M03-E08 (level input protection; confirm included)"
+07-25,Pressure divider resistors,2,15 kOhm 1 percent each; 1:1 attenuation for 0.5–4.5 V signal,Commercial,ADC1 GPIO35,"M04-E08 (divider; conflicting values to reconcile)"
+07-26,Pressure ADC filter capacitor,1,100 nF provisional; calibrate with pressure gauge,Commercial,GPIO35 input,"M04-E08 (ADC filter capacitor only)"
+07-27,Driver default-state resistors,1 lot,External pulls force CH1–4 off and PCA OE high; verify module logic,Commercial,Carrier,""
+07-28,Logic buffer if required,1,3.3 V input compatible 5 V output; e.g. 74AHCT125; check servo signal specs,Conditional,Servo signal path,""
+07-29,Decoupling and bulk capacitors,1 lot,100 nF logic plus rail bulk per converter/driver datasheets,Commercial,Carrier and distribution,""
+07-30,I2C pullups,1 set,Effective 3.3 V pull-up verified incl M06 and PCA boards,Shared M06 counted once if already provided,SDA/SCL,"06-25 (I2C pull-up network; check effective resistance)"
+07-31,Enclosure and removable lid,1,360 x 280 x 112 mm nominal; splash-resistant selection and thermal analysis required,Commercial enclosure or fabricated,Chassis,""
+07-32,Insulating divider,1,Segregation between logic and power bay,Commercial or fabricated,Enclosure,""
+07-33,Mounting floor standoffs,1 lot,M2.5/M3; match actual boards; insulating where needed,Commercial,All boards,""
+07-34,Chassis flanges and fasteners,4 sets,M5/M6 as measured; locking nuts,Commercial,Chassis,"09-09 (chassis fasteners only; reconcile count)"
+07-35,PCB screw terminal and keyed connectors,1 lot,Sensor tower 6-pin; level 3-pin; source 2-pin; pressure 3-pin; driver and status,Commercial,Carrier,"06-31 (controller mating connector only; count pair once); 09-30 (controller mating connector only; count pair once); 09-31 (controller mating connector only; count pair once); 09-32 (controller mating connector only; count pair once); 09-33 (controller mating connector only; count pair once); 09-34 (controller mating connector only; count pair once); M03-E03 (controller mating connector only; count pair once); M04-E06 (controller mating connector only; count pair once)"
+07-36,Actuator output connectors,5 sets,2 pump 2 valve 1 servo harness; adequate DC current and polarity,Shared existing harness connectors if supplied,Power bay,"05-32 (matching actuator connector only; do not duplicate pair); 09-26 (matching actuator connector only; do not duplicate pair); 09-27 (matching actuator connector only; do not duplicate pair); 09-28 (matching actuator connector only; do not duplicate pair); 09-29 (matching actuator connector only; do not duplicate pair); M02-E03 (matching actuator connector only; do not duplicate pair); M04-E02 (matching actuator connector only; do not duplicate pair)"
+07-37,Power input connectors,2 sets,Logic and fused actuator feed or split at approved upstream point,Rated hardware only,Front entry,"08-10 (logic mating connector only); 08-11 (fallback mating connector only); 08-16 (matching input connector only)"
+07-38,Cable glands,11,Size for actual cable OD; splash protection and strain relief,Commercial,Panel entry,"09-35 (matching loom/gland/strain relief only; local parts separate)"
+07-39,Signal harness and cable sleeve,1 lot,22–26 AWG candidate only; verify signal and supply current,Shared harnesses counted once,Logic bay,"06-31 (matching signal harness/sleeve portion only); 09-30 (matching signal harness/sleeve portion only); 09-31 (matching signal harness/sleeve portion only); 09-32 (matching signal harness/sleeve portion only); 09-33 (matching signal harness/sleeve portion only); 09-34 (matching signal harness/sleeve portion only); 09-35 (matching loom/gland/strain relief only; local parts separate); M03-E04 (matching signal harness/sleeve portion only); M04-E06 (matching signal harness/sleeve portion only)"
+07-40,High current copper wire and crimp lugs,1 lot,Size from measured peak and protected branch ampacity; do not route through carrier,Commercial,Power bay,"08-16 (matching power wiring portion only; reconcile length/ampacity); 08-32 (matching power wiring portion only; reconcile length/ampacity); 09-25 (matching power wiring portion only; reconcile length/ampacity); 09-26 (matching power wiring portion only; reconcile length/ampacity); 09-27 (matching power wiring portion only; reconcile length/ampacity); 09-28 (matching power wiring portion only; reconcile length/ampacity); 09-29 (matching power wiring portion only; reconcile length/ampacity); M02-E01 (matching power wiring portion only; reconcile length/ampacity); M02-E02 (matching power wiring portion only; reconcile length/ampacity); M04-E01 (matching power wiring portion only; reconcile length/ampacity)"
+07-41,Labeling and terminal covers,1 lot,CH1–4; polarity; STOP; power rails; exposed terminal protection,Commercial,Enclosure,""
+07-42,Mounting screws and washers,1 lot,M2.5/M3/M4 per hardware,Commercial,Enclosure and drivers,""
+07-43,Heat sink/thermal mounting hardware,1 lot,Driver manufacturer recommended ventilation and isolation; verify temperature,Conditional,Power bay,""

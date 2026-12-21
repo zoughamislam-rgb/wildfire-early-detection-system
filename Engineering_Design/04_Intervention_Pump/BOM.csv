@@ -1,33 +1,33 @@
-Item_ID,Category,Component,Quantity,Unit,Specification,Requirement,Notes
-M04-H01,Hydraulic,12 V EF2200-class diaphragm pump,1,pc,Separate physical pump; same model as M02; 3/8 FNPT provisional,Required,"Confirm actual curve, duty, shutoff pressure and port type"
-M04-H02,Hydraulic,Reinforced suction hose D,0.6,m,10 mm ID provisional; collapse resistant,Shared,Already in M03-H08; count once
-M04-H03,Hydraulic,Pump plastic MNPT hose barb adapters,2,pc,3/8 MNPT to 10 mm ID hose concept,Required if not supplied,"Verify NPT, not BSP; match manufacturer"
-M04-H04,Hydraulic,Detachable suction union,1,pc,10 mm ID; airtight,Shared,M03-H07; count once if shared coupling
-M04-H05,Hydraulic,Reinforced pressure jumper,0.3,m,10 mm ID provisional; rated for verified max pressure,Required,Pump outlet to manifold
-M04-H06,Hydraulic,Pressure manifold tees and adapters,1,set,"Water compatible; E, gauge, sensor and bypass branch",Required,Use rated stock fittings; CAD envelope only
-M04-H07,Hydraulic,Mechanical full-flow bypass pressure regulator,1,pc,Adjustable around 2 bar; compatible with maximum pump flow and pressure,Required,Verify regulator capacity and failure behavior; add independent relief if required
-M04-H08,Hydraulic,Pressure gauge,1,pc,0–10 bar provisional; compatible thread,Required,Confirm pressure rating and resolution
-M04-H09,Hydraulic,Pressure transducer,1,pc,"0–10 bar, 5 V powered 0.5–4.5 V output concept",Recommended,Verify actual supply/output and fitting; connect to protected ADC
-M04-H10,Hydraulic,E pressure hose and detachable coupling,1,set,10 mm ID provisional; length to suit M05; pressure rated,Shared,Count once with M05
-M04-H11,Hydraulic,R bypass return hose and detachable coupling,1,set,10 mm ID provisional; rated and sized for full pump flow,Required,"Free discharge above open M03 neck, no backpressure"
-M04-H12,Hydraulic,Return nozzle support bracket,1,pc,Removable external support near M03 neck,Shared,New R interface; not in M04 CAD
-M04-H13,Hydraulic,Stainless hose clamps,6,pc,"Sized to hose OD, pressure/suction rated",Required,3 local and mating ends; exact count depends on fittings
-M04-H14,Hydraulic,Compatible fitting sealant,1,pack,Manufacturer approved; no sealant on O-ring joints,Conditional,Shared stock; verify torque
-M04-H15,Hydraulic,Independent mechanical relief / safe discharge,1,set,Select if regulator and certified pressure limit do not ensure safe system,Conditional,Engineer verify after weakest component and pump shutoff known
-M04-M01,Mechanical,Aluminium removable baseplate,1,pc,330 x 300 x 6 mm provisional,Required,Shared chassis interface
-M04-M02,Mechanical,Mounting brackets or factory feet,2,set,Match actual pump; vibration isolation,Required,Factory feet preferred where supplied
-M04-M03,Mechanical,Rubber isolators,4,pc,Match mounting arrangement,Required if not supplied,Do not compress
-M04-M04,Mechanical,Pump mount fastener sets,4,set,"Bolts, washers, locknuts; size per pump",Required,Verify actual holes
-M04-M05,Mechanical,Chassis mounting fastener sets,4,set,M6 provisional,Required,Verify chassis dimensions
-M04-M06,Mechanical,Rubber baseplate pads,4,pc,18 x 18 mm concept,Optional,Stable and secure
-M04-M07,Mechanical,Plumbing support brackets and P clips,3,set,Sized to hose and manifold; with bolts,Required,Avoid loads on pump ports
-M04-M08,Mechanical,Regulator support,1,set,Custom bracket and fasteners,Required,Match actual part
-M04-E01,Electrical,Red/black copper power wires,1,pair,2.5 mm² provisional; length and ampacity to suit,Required,Check voltage drop and startup current
-M04-E02,Electrical,Two-pin keyed DC power connector,1,pair,Rated above verified startup and running current,Required,Splash protected
-M04-E03,Electrical,Fuse and DC holder,1,set,Rating according to actual pump label and cable; near branch source,Required,Do not duplicate supplied fuse; CAD placement illustrative
-M04-E04,Electrical,Motor driver CH2 and inductive protection,1,channel,12 V; verify startup/thermal ratings,Shared,Module 07 PCB; count once
-M04-E05,Electrical,Manual DC safety disconnect,1,pc,Rated for branch and fuse,Required,Shared service disconnect if correctly rated
-M04-E06,Electrical,Pressure sensor harness/connector,1,set,5 V/GND/SIG provisional; waterproof connection,Required if sensor used,Module 07 ADC
-M04-E07,PCB,Regulated 5 V sensor supply,1,channel,Actual transducer spec,Shared,Module 07
-M04-E08,PCB,ADC attenuator/filter/protection,1,set,"10k/15k divider, capacitor and suitable transient protection provisional",Shared,Module 07; confirm ADC range
-M04-E09,Electrical,"Crimp terminals, heat shrink, cable ties, strain relief",1,set,Route away from water,Required,Shared stock
+Item_ID,Category,Component,Quantity,Unit,Specification,Requirement,Notes,"Shared_With"
+M04-H01,Hydraulic,12 V EF2200-class diaphragm pump,1,pc,Separate physical pump; same model as M02; 3/8 FNPT provisional,Required,"Confirm actual curve, duty, shutoff pressure and port type",""
+M04-H02,Hydraulic,Reinforced suction hose D,0.6,m,10 mm ID provisional; collapse resistant,Shared,Already in M03-H08; count once,"09-17 (D hose; reconcile length); M03-H08 (D hose; reconcile length)"
+M04-H03,Hydraulic,Pump plastic MNPT hose barb adapters,2,pc,3/8 MNPT to 10 mm ID hose concept,Required if not supplied,"Verify NPT, not BSP; match manufacturer","09-23 (interface fittings only if included; confirm count)"
+M04-H04,Hydraulic,Detachable suction union,1,pc,10 mm ID; airtight,Shared,M03-H07; count once if shared coupling,"09-22 (applicable union only; reconcile count); M03-H07 (D union only; if same coupling)"
+M04-H05,Hydraulic,Reinforced pressure jumper,0.3,m,10 mm ID provisional; rated for verified max pressure,Required,Pump outlet to manifold,""
+M04-H06,Hydraulic,Pressure manifold tees and adapters,1,set,"Water compatible; E, gauge, sensor and bypass branch",Required,Use rated stock fittings; CAD envelope only,"09-23 (interface fittings only if included; confirm count)"
+M04-H07,Hydraulic,Mechanical full-flow bypass pressure regulator,1,pc,Adjustable around 2 bar; compatible with maximum pump flow and pressure,Required,Verify regulator capacity and failure behavior; add independent relief if required,""
+M04-H08,Hydraulic,Pressure gauge,1,pc,0–10 bar provisional; compatible thread,Required,Confirm pressure rating and resolution,"09-41 (pressure gauge only; flow measurement separate)"
+M04-H09,Hydraulic,Pressure transducer,1,pc,"0–10 bar, 5 V powered 0.5–4.5 V output concept",Recommended,Verify actual supply/output and fitting; connect to protected ADC,""
+M04-H10,Hydraulic,E pressure hose and detachable coupling,1,set,10 mm ID provisional; length to suit M05; pressure rated,Shared,Count once with M05,"05-20 (E coupling only; if same union); 09-18 (E hose; reconcile length); 09-22 (applicable union only; reconcile count)"
+M04-H11,Hydraulic,R bypass return hose and detachable coupling,1,set,10 mm ID provisional; rated and sized for full pump flow,Required,"Free discharge above open M03 neck, no backpressure","09-19 (R hose; verify length); 09-22 (applicable union only; reconcile count)"
+M04-H12,Hydraulic,Return nozzle support bracket,1,pc,Removable external support near M03 neck,Shared,New R interface; not in M04 CAD,"09-20 (R return support)"
+M04-H13,Hydraulic,Stainless hose clamps,6,pc,"Sized to hose OD, pressure/suction rated",Required,3 local and mating ends; exact count depends on fittings,"09-23 (matching interface clamps only; reconcile count); M03-H09 (D mating clamp only; reconcile count)"
+M04-H14,Hydraulic,Compatible fitting sealant,1,pack,Manufacturer approved; no sealant on O-ring joints,Conditional,Shared stock; verify torque,"05-34 (common sealant only if compatible; gaskets separate); M01-H11 (common compatible sealant stock; confirm); M02-H08 (common compatible sealant stock; confirm)"
+M04-H15,Hydraulic,Independent mechanical relief / safe discharge,1,set,Select if regulator and certified pressure limit do not ensure safe system,Conditional,Engineer verify after weakest component and pump shutoff known,""
+M04-M01,Mechanical,Aluminium removable baseplate,1,pc,330 x 300 x 6 mm provisional,Required,Shared chassis interface,""
+M04-M02,Mechanical,Mounting brackets or factory feet,2,set,Match actual pump; vibration isolation,Required,Factory feet preferred where supplied,""
+M04-M03,Mechanical,Rubber isolators,4,pc,Match mounting arrangement,Required if not supplied,Do not compress,""
+M04-M04,Mechanical,Pump mount fastener sets,4,set,"Bolts, washers, locknuts; size per pump",Required,Verify actual holes,""
+M04-M05,Mechanical,Chassis mounting fastener sets,4,set,M6 provisional,Required,Verify chassis dimensions,"09-09 (chassis fasteners only; reconcile count)"
+M04-M06,Mechanical,Rubber baseplate pads,4,pc,18 x 18 mm concept,Optional,Stable and secure,""
+M04-M07,Mechanical,Plumbing support brackets and P clips,3,set,Sized to hose and manifold; with bolts,Required,Avoid loads on pump ports,"09-24 (shared route supports only; local supports separate)"
+M04-M08,Mechanical,Regulator support,1,set,Custom bracket and fasteners,Required,Match actual part,""
+M04-E01,Electrical,Red/black copper power wires,1,pair,2.5 mm² provisional; length and ampacity to suit,Required,Check voltage drop and startup current,"07-40 (matching power wiring portion only; reconcile length/ampacity); 09-27 (CH2 harness component; reconcile length/ends)"
+M04-E02,Electrical,Two-pin keyed DC power connector,1,pair,Rated above verified startup and running current,Required,Splash protected,"07-36 (matching actuator connector only; do not duplicate pair); 09-27 (CH2 harness component; reconcile length/ends)"
+M04-E03,Electrical,Fuse and DC holder,1,set,Rating according to actual pump label and cable; near branch source,Required,Do not duplicate supplied fuse; CAD placement illustrative,"07-17 (corresponding branch holder only); 07-18 (corresponding branch fuse only)"
+M04-E04,Electrical,Motor driver CH2 and inductive protection,1,channel,12 V; verify startup/thermal ratings,Shared,Module 07 PCB; count once,"07-05 (CH2 only); 07-07 (CH2 protection if not integrated)"
+M04-E05,Electrical,Manual DC safety disconnect,1,pc,Rated for branch and fuse,Required,Shared service disconnect if correctly rated,"07-16 (conditional common disconnect; verify branch isolation needs); M02-E06 (conditional common service disconnect; only if correctly rated/isolation retained)"
+M04-E06,Electrical,Pressure sensor harness/connector,1,set,5 V/GND/SIG provisional; waterproof connection,Required if sensor used,Module 07 ADC,"07-35 (controller mating connector only; count pair once); 07-39 (matching signal harness/sleeve portion only); 09-32 (pressure harness)"
+M04-E07,PCB,Regulated 5 V sensor supply,1,channel,Actual transducer spec,Shared,Module 07,"07-08 (5 V rail provision; verify source architecture)"
+M04-E08,PCB,ADC attenuator/filter/protection,1,set,"10k/15k divider, capacitor and suitable transient protection provisional",Shared,Module 07; confirm ADC range,"07-25 (divider; conflicting values to reconcile); 07-26 (ADC filter capacitor only)"
+M04-E09,Electrical,"Crimp terminals, heat shrink, cable ties, strain relief",1,set,Route away from water,Required,Shared stock,"09-35 (matching loom/gland/strain relief only; local parts separate); M02-E07 (common wiring accessory stock; actual terminals/lengths separate)"

@@ -1,39 +1,39 @@
-ID,Item,Qty,Specification,Availability or substitute,Mount or interface
-06-01,Analog IR flame sensor,3,DFRobot DFR0076 class 3.3 V analog; 30 x 22 mm nominal,Unconfirmed; KY-026 analog if supply and output verified,Left centre right at -25 0 +25 degrees
-06-02,Infrared temperature sensor,1,MLX90614 3 V Bxx/Dxx variant; compatible breakout and FOV,Unconfirmed; simulated thermal channel,Central upper bracket
-06-03,Ambient T RH sensor,1,DHT22/AM2302 module 3.3 V,Unconfirmed; SHT31/BME280 if interface revised,Ventilated shield
-06-04,Gas/smoke indicator,1,MQ-2 module regulated 5 V with analog output,Unconfirmed; omit/simulate for low power demo,Separate ventilated bracket
-06-05,ADC breakout,1,ADS1115 4 single-ended channels 3.3 V I2C,Unconfirmed; equivalent ADC or MCU ADC if qualified,Dry junction
-06-06,Baseplate,1,140 x 160 x 6 mm nominal aluminum,Local cut or rigid alternative,Chassis
-06-07,Hollow mast,1,30 x 30 x 2 mm nominal 264 mm length,Aluminum tube or stiff extrusion,Base
-06-08,Mast foot,1,62 x 62 x 8 mm nominal,Local fabrication,Base
-06-09,Mast bracing gussets,2,Reinforced angle brackets,Print or metal,Foot
-06-10,Optical crossbeam,1,130 x 18 x 12 mm nominal,Print or metal,Mast
-06-11,Adjustable optical brackets,3,Nominal 35 x 40 mm mounts with yaw adjustment,Printed or fabricated,Optical beam
-06-12,Open optical hoods,3,Shallow baffled roof; preserve measured FOV,Print black nonreflective,Flame sensors
-06-13,IR thermometer bracket,1,Match actual breakout,Printed,Upper mast
-06-14,IR rain roof,1,Open front; no ordinary glass over aperture,Print or fabricate,MLX
-06-15,Environmental offset arms,2,55 mm nominal brackets,Print or fabricate,Mast
-06-16,DHT22 ventilated shield,1 set,Three louvers and four spacers; airflow maintained,Commercial or print,Left arm
-06-17,MQ2 rain cap and standoffs,1 set,Open ventilation; keep heater away from plastics/ambient sensor,Commercial or fabricated,Right arm
-06-18,Sensor PCB standoff assortment,1 lot,M2/M3; verify actual mounting pattern,Commercial,Boards
-06-19,Dry junction enclosure,1,112 x 56 x 46 mm concept with removable lid,Commercial splash-resistant enclosure,Base near mast
-06-20,Junction carrier PCB,1,Prototype perfboard or custom PCB; 92 x 43 mm nominal,Autonomous electronics teammate,ADC and divider
-06-21,Resistor upper divider,1,12 kOhm 1 percent; verify ADC voltage and output loading,Commercial,MQ AO to ADC A3
-06-22,Resistor lower divider,1,18 kOhm 1 percent,Commercial,A3 to GND
-06-23,ADC input filter capacitor,1,100 nF provisional verify settling time,Commercial,A3 to GND
-06-24,DHT data pull-up,1,4.7 to 10 kOhm to 3.3 V if module lacks,Commercial,DHT DATA
-06-25,I2C pull-up resistors,2,4.7 kOhm nominal only if absent; check effective combination,Commercial,SDA/SCL to 3.3 V
-06-26,Decoupling capacitors,1 lot,100 nF local and 10 uF rail bulk provisional,Commercial,3.3/5 V rails
-06-27,Flame harness,3,3-pin power GND analog signal,Commercial,Optical mounts
-06-28,MLX harness,1,4-pin power GND SDA SCL,Commercial,Mast
-06-29,DHT harness,1,3-pin power GND data,Commercial,Left arm
-06-30,MQ harness,1,3-pin power GND AO; heater current rated,Commercial,Right arm
-06-31,M07 main harness,1,6-conductor 5V 3.3V GND SDA SCL DATA; verify current and length,Commercial,Keyed dry-side connector
-06-32,Cable gland plus strain relief,1 set,Match enclosure/harness,Commercial,Junction
-06-33,Cable clips and sleeve,1 lot,Secure along mast; avoid optics airflow and spray,Commercial or printed,Mast
-06-34,Chassis fasteners,4,M6 bolts washers nuts,Commercial,Base
-06-35,Fastener assortment,1 lot,M2 M3 M4 bolts washers locknuts,Commercial,Sensor and mast brackets
-06-36,Regulated 5 V/3.3 V rails,1 set,Provided by M07/power system; verify current and regulation,Shared BOM do not duplicate,M07 interface
-06-37,Splash shield and gasket,1 set,Weather resistance not certified; open optical apertures and ventilation,Commercial or fabricated,Enclosure/mounts
-06-38,Enclosure base standoffs,4,17 mm nominal with mounting screws,Commercial,Base to junction enclosure
+ID,Item,Qty,Specification,Availability or substitute,Mount or interface,"Shared_With"
+06-01,Analog IR flame sensor,3,DFRobot DFR0076 class 3.3 V analog; 30 x 22 mm nominal,Unconfirmed; KY-026 analog if supply and output verified,Left centre right at -25 0 +25 degrees,""
+06-02,Infrared temperature sensor,1,MLX90614 3 V Bxx/Dxx variant; compatible breakout and FOV,Unconfirmed; simulated thermal channel,Central upper bracket,""
+06-03,Ambient T RH sensor,1,DHT22/AM2302 module 3.3 V,Unconfirmed; SHT31/BME280 if interface revised,Ventilated shield,""
+06-04,Gas/smoke indicator,1,MQ-2 module regulated 5 V with analog output,Unconfirmed; omit/simulate for low power demo,Separate ventilated bracket,""
+06-05,ADC breakout,1,ADS1115 4 single-ended channels 3.3 V I2C,Unconfirmed; equivalent ADC or MCU ADC if qualified,Dry junction,""
+06-06,Baseplate,1,140 x 160 x 6 mm nominal aluminum,Local cut or rigid alternative,Chassis,""
+06-07,Hollow mast,1,30 x 30 x 2 mm nominal 264 mm length,Aluminum tube or stiff extrusion,Base,""
+06-08,Mast foot,1,62 x 62 x 8 mm nominal,Local fabrication,Base,""
+06-09,Mast bracing gussets,2,Reinforced angle brackets,Print or metal,Foot,""
+06-10,Optical crossbeam,1,130 x 18 x 12 mm nominal,Print or metal,Mast,""
+06-11,Adjustable optical brackets,3,Nominal 35 x 40 mm mounts with yaw adjustment,Printed or fabricated,Optical beam,""
+06-12,Open optical hoods,3,Shallow baffled roof; preserve measured FOV,Print black nonreflective,Flame sensors,""
+06-13,IR thermometer bracket,1,Match actual breakout,Printed,Upper mast,""
+06-14,IR rain roof,1,Open front; no ordinary glass over aperture,Print or fabricate,MLX,""
+06-15,Environmental offset arms,2,55 mm nominal brackets,Print or fabricate,Mast,""
+06-16,DHT22 ventilated shield,1 set,Three louvers and four spacers; airflow maintained,Commercial or print,Left arm,""
+06-17,MQ2 rain cap and standoffs,1 set,Open ventilation; keep heater away from plastics/ambient sensor,Commercial or fabricated,Right arm,""
+06-18,Sensor PCB standoff assortment,1 lot,M2/M3; verify actual mounting pattern,Commercial,Boards,""
+06-19,Dry junction enclosure,1,112 x 56 x 46 mm concept with removable lid,Commercial splash-resistant enclosure,Base near mast,""
+06-20,Junction carrier PCB,1,Prototype perfboard or custom PCB; 92 x 43 mm nominal,Autonomous electronics teammate,ADC and divider,""
+06-21,Resistor upper divider,1,12 kOhm 1 percent; verify ADC voltage and output loading,Commercial,MQ AO to ADC A3,""
+06-22,Resistor lower divider,1,18 kOhm 1 percent,Commercial,A3 to GND,""
+06-23,ADC input filter capacitor,1,100 nF provisional verify settling time,Commercial,A3 to GND,""
+06-24,DHT data pull-up,1,4.7 to 10 kOhm to 3.3 V if module lacks,Commercial,DHT DATA,"07-23 (DHT pull-up if provided on either board)"
+06-25,I2C pull-up resistors,2,4.7 kOhm nominal only if absent; check effective combination,Commercial,SDA/SCL to 3.3 V,"07-30 (I2C pull-up network; check effective resistance)"
+06-26,Decoupling capacitors,1 lot,100 nF local and 10 uF rail bulk provisional,Commercial,3.3/5 V rails,""
+06-27,Flame harness,3,3-pin power GND analog signal,Commercial,Optical mounts,""
+06-28,MLX harness,1,4-pin power GND SDA SCL,Commercial,Mast,""
+06-29,DHT harness,1,3-pin power GND data,Commercial,Left arm,""
+06-30,MQ harness,1,3-pin power GND AO; heater current rated,Commercial,Right arm,""
+06-31,M07 main harness,1,6-conductor 5V 3.3V GND SDA SCL DATA; verify current and length,Commercial,Keyed dry-side connector,"07-35 (controller mating connector only; count pair once); 07-39 (matching signal harness/sleeve portion only); 09-30 (same tower harness)"
+06-32,Cable gland plus strain relief,1 set,Match enclosure/harness,Commercial,Junction,""
+06-33,Cable clips and sleeve,1 lot,Secure along mast; avoid optics airflow and spray,Commercial or printed,Mast,"09-35 (matching loom/gland/strain relief only; local parts separate)"
+06-34,Chassis fasteners,4,M6 bolts washers nuts,Commercial,Base,"09-09 (chassis fasteners only; reconcile count)"
+06-35,Fastener assortment,1 lot,M2 M3 M4 bolts washers locknuts,Commercial,Sensor and mast brackets,""
+06-36,Regulated 5 V/3.3 V rails,1 set,Provided by M07/power system; verify current and regulation,Shared BOM do not duplicate,M07 interface,"07-08 (5 V rail provision; verify source architecture); 07-09 (3.3 V rail provision); 08-05 (solar 5 V feed if selected; distinct from fallback buck)"
+06-37,Splash shield and gasket,1 set,Weather resistance not certified; open optical apertures and ventilation,Commercial or fabricated,Enclosure/mounts,""
+06-38,Enclosure base standoffs,4,17 mm nominal with mounting screws,Commercial,Base to junction enclosure,""
